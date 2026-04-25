@@ -1,0 +1,21 @@
+const axios = require('axios');
+require('dotenv').config();
+
+async function testDirectV1() {
+  const url = `https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent?key=${process.env.GEMINI_API_KEY}`;
+  
+  try {
+    const response = await axios.post(url, {
+      contents: [{ parts: [{ text: "Hi" }] }]
+    });
+    console.log('Success (v1):', JSON.stringify(response.data, null, 2));
+  } catch (err) {
+    if (err.response) {
+      console.log('Error (v1):', err.response.status, err.response.data);
+    } else {
+      console.log('Error (v1):', err.message);
+    }
+  }
+}
+
+testDirectV1();

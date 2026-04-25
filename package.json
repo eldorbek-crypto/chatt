@@ -1,0 +1,19 @@
+{
+  "name": "chatgpt-telegram-bot",
+  "version": "1.0.0",
+  "description": "Pro ChatGPT Telegram Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "form-data": "^4.0.0",
+    "lowdb": "^1.0.0",
+    "openai": "^4.28.0",
+    "telegraf": "^4.16.3"
+  }
+}
