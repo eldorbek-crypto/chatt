@@ -9,7 +9,7 @@ const axios = require('axios');
 const BOT_TOKEN = process.env.BOT_TOKEN;
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'fihole';
 const PORT = process.env.PORT || 3000;
-const APP_URL = process.env.APP_URL || `http://localhost:${PORT}`;
+const APP_URL = process.env.APP_URL || 'https://chatt-57tk.onrender.com';
 
 const bot = new Telegraf(BOT_TOKEN);
 const app = express();
