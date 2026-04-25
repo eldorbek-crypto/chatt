@@ -6,7 +6,7 @@ const express = require('express');
 const axios = require('axios');
 
 // --- KONFIGURATSIYA ---
-const BOT_TOKEN = process.env.BOT_TOKEN;
+const BOT_TOKEN = process.env.BOT_TOKEN || '8426785987:AAFXCa30oaLIBI72vc0cKJ96prFdlr3zGyk';
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'fihole';
 const PORT = process.env.PORT || 3000;
 const APP_URL = process.env.APP_URL || 'https://chatt-57tk.onrender.com';
