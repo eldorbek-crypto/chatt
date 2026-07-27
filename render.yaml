@@ -1,0 +1,17 @@
+services:
+  - type: worker
+    name: smm-panel-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m bot.main
+    envVars:
+      - key: BOT_TOKEN
+        value: 8718645951:AAFBI3UzrNPFSpLDr7PpZqm86CozyzSMpOs
+      - key: ADMIN_USERNAME
+        value: fihole
+      - key: SMM_API_URL
+        value: https://justanotherpanel.com/api/v2
+      - key: SMM_API_KEY
+        value: your_smm_api_key_here
+      - key: COIN_SYMBOL
+        value: UZS
